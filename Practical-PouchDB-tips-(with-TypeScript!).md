@@ -1,5 +1,3 @@
-# Practical PouchDB with Typescript
-
 PouchDB has very extensive and useful Typescript typings with excellent in-IDE usage comments that are available as part of the (also excellent) autosuggestions. The documentation for how to use all of this properly is, however, a bit terse. As of December 2022, it consists of:
 
 1. Seven lines on [the offical PouchDB setup page](https://pouchdb.com/guides/setup-pouchdb.html#typescript)
