@@ -73,7 +73,7 @@ const docs = await localDB.allDocs({ include_docs: true })
 const firstDesc = docs.rows[0].doc!.desc
 ```
 
-## Being explicit about which types apply to what you're doing
+### Being explicit about which types apply to what you're doing
 
 I mentioned above that you can instantiate a PouchDB with multiple types, or a union type: `new PouchDB<Task | Config>('db')`. This will require you to be really explicit about which type the doc you’re dealing with actually has, for example:
 
@@ -103,7 +103,7 @@ Because `type` doesn’t exist in our `Config` doc type and TypeScript reeeally 
 
 In other words: try to avoid instantiating a PouchDB with multiple types, or a union type, it really only makes your code a lot messier and prone to breaking. It’s actually cleaner to have multiple instances, one per type, or, even better, split out your PouchDB instantiations into separate components that each only deal with one document type.
 
-## I need a CouchDB internal key in my data.
+### I need a CouchDB internal key in my data.
 
 Right. You might need to access (or set) `_id` on your `Task`, maybe because you have meaningful `_id`s. Your `Task` type definition doesn’t include it, and you’re using the doc outside of a PouchDB instance method, so all the meta types (the internal keys like `_id`) aren’t there.
 
