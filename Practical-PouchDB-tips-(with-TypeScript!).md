@@ -56,7 +56,7 @@ But, these niggles aside, everything just works: you can start typing `doc.` and
 
 ## Step 3: Nudging TypeScript when it doesn’t know what you know
 
-### Being explicit about which keys exists
+### Being explicit about which keys exist
 
 Documents from PouchDB don’t have a fixed shape, sometimes they `include_docs`, sometimes they don’t, same for attachments and conflicts. Occasionally, you need to nudge TS in the right direction here. Consider:
 
@@ -172,7 +172,7 @@ onMount(async () => {
 
 ## Deleted documents and `selector`
 
-It sounds amazing: pre-filter your changes feeds (or allDocs queries) by providing a `selector` to the method options, and only listen for exactly the changes you want. This almost works, too, but you’ll find you might be missing all deletes, for example if you’re deleting a doc in Fauxton and that deletion gets synced to your local PouchDB:
+It sounds amazing: pre-filter your changes feeds (or replications) by providing a `selector` to the method options, and only listen for exactly the changes you want. This almost works, too, but you’ll find you might be missing all deletes, for example if you’re deleting a doc in Fauxton and that deletion gets synced to your local PouchDB:
 
 ```typescript
 localDB = new PouchDB<Task>(dbName)
